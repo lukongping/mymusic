@@ -1,0 +1,55 @@
+name: mymusic
+description: "A lightweight, plugin-based open source desktop music player."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.12.0
+
+  # 状态管理：编译期安全、可测试
+  flutter_riverpod: ^3.5.0
+
+  # 本地存储：纯 Dart，无原生编译
+  hive_ce: ^2.24.0
+  hive_ce_flutter: 2.2.0
+  path_provider: ^2.1.6
+
+  # 元数据：纯 Dart
+  audio_metadata_reader: ^1.8.1
+
+  # 播放：平台原生实现，官方团队维护
+  audioplayers: ^6.8.1
+
+  # 网络
+  http: ^1.6.0
+
+  # 文件/目录选择
+  file_picker: 8.1.0
+
+  # 桌面窗口与托盘
+  window_manager: 0.3.9
+  tray_manager: 0.2.3
+  yaml: ^3.1.4
+  quickjs_engine: ^0.1.7
+  crypto: ^3.0.8
+  hotkey_manager: 0.2.0
+  flutter_media_session: 2.6.0
+  desktop_multi_window:
+    path: plugins/desktop_multi_window
+  mpv_audio_kit: 0.7.2
+  # 桌面文件拖拽导入：verified publisher mixin.dev，BSD，支持 Win/Mac/Linux
+  # 0.8.x 与 file_picker 8.1.0 共用 cross_file ^0.3.3，避免版本冲突
+  desktop_drop: ^0.8.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

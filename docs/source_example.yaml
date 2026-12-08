@@ -1,0 +1,49 @@
+# 声明式音源配置模板（非真实音源，仅演示格式）
+# 复制到应用配置目录或粘贴到「设置 → 添加声明式音源」即可加载
+id: example
+name: 示例音源
+version: 1.0.0
+author: community
+protocolVersion: "1.0.0"
+capabilities:
+  - search
+  - playUrl
+  - lyric
+
+# 域名白名单：留空则拒绝所有网络请求（安全默认）
+permissions:
+  domains:
+    - api.example.com
+  timeoutMs: 15000
+  allowCookie: false
+
+baseUrl: https://api.example.com
+headers: {}
+
+endpoints:
+  search:
+    path: /search
+    params:
+      q: "{keyword}"
+      page: "{page}"
+  playUrl:
+    path: /url
+    params:
+      id: "{track.rawId}"
+  lyric:
+    path: /lyric
+    params:
+      id: "{track.rawId}"
+
+mapping:
+  list: "$.data.songs[*]"
+  track:
+    id: "$.id"
+    title: "$.name"
+    artist: "$.artist[0].name"
+    album: "$.album.name"
+    duration: "$.duration"
+    artwork: "$.cover"
+  url: "$.data.url"
+  lyric: "$.lrc"
+  translation: "$.translation"

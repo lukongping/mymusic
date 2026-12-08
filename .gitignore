@@ -1,0 +1,88 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Widget Preview related
+.widget_preview/
+
+# 用户自有音源备份：本项目不内置、不提供任何音源链接，
+# 音源仅由用户自行导入，备份目录不得进入版本库或分发包。
+/.workbuddy/user_sources_backup/
+/音源/
+lyrics_selftest.log
+startup_error.log
+lyrics_window_error.log
+
+# AI 工作记忆、调试产物与个人开发痕迹：不随开源分发。
+/.workbuddy/
+/.ai-memory/
+/.impeccable.md
+/.idea/
+/*.iml
+/kw_probe.json
+/.metadata
+
+# 开发过程截图与交付记录（含个人曲库信息），开源版只保留 docs/ARCHITECTURE.md。
+/docs/*.png
+/docs/*.bmp
+/docs/FINAL_DELIVERY.md
+/docs/COMPLETION_PLAN.md
+/docs/DIAGNOSIS_AND_V2V3_PLAN.md
+/docs/_capture.py
+
+# 本地测试音源目录（使用者自行提供，不入库）。
+/.local_test_sources/
+
+# 原生编译产物：开源只含源码，由使用者本地构建生成。
+/native/build/
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.so
